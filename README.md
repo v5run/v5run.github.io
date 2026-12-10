@@ -25,7 +25,7 @@ three toys live on it:
 - `images/paper-crumple.svg`, `images/paper-fade.svg` — the paper's relief and the
   uneven print density, as svg filter tiles
 
-deep links: `/#about`, `/#stack`, `/#experience`, `/#projects`, `/#total`, `/#contact`. respects `prefers-reduced-motion` (no typing, no trail, a still desk, everything shown).
+deep links: `/#about`, `/#stack`, `/#experience`, `/#total`, `/#contact`. respects `prefers-reduced-motion` (no typing, no trail, a still desk, everything shown).
 
 plain static html/css/js — no build step. served by github pages. bump the `?v=` on the
 css/js links in `index.html` when they change, so a cached copy never meets new html.
